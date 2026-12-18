@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Mansi Roadways Favicon">
+  <defs>
+    
+    <linearGradient id="bgRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D92027" />
+      <stop offset="100%" stop-color="#B9171E" />
+    </linearGradient>
+
+    
+    <mask id="roadCutout">
+      <rect width="512" height="512" fill="#FFFFFF" />
+      
+      <path d="M 38,395 C 145,270 280,192 430,152 L 438,168 C 295,212 195,288 125,395 Z" fill="#000000" />
+    </mask>
+  </defs>
+
+  
+  <rect x="0" y="0" width="512" height="512" rx="112" ry="112" fill="url(#bgRed)" />
+
+  
+  <path fill="#FFFFFF" mask="url(#roadCutout)" d="
+      M 46,386
+      L 132,126
+      L 198,126
+      L 248,220
+      L 328,126
+      L 404,126
+      L 368,386
+      L 292,386
+      L 318,228
+      L 228,318
+      L 168,228
+      L 108,386
+      Z
+    " />
+
+  
+  <g fill="#FFFFFF">
+    
+    <path d="
+      M 62,386
+      C 158,282 278,205 426,158
+      L 432,172
+      C 298,226 226,302 198,386
+      Z
+    " />
+
+    
+    <path d="
+      M 412,148
+      L 476,144
+      L 436,196
+      L 429,170
+      Z
+    " />
+  </g>
+
+  
+  <g fill="url(#bgRed)">
+    <polygon points="154,356 184,322 204,322 174,356" />
+    <polygon points="212,296 244,266 262,266 232,296" />
+    <polygon points="274,244 306,220 321,220 291,244" />
+    <polygon points="334,205 362,188 374,188 348,205" />
+  </g>
+</svg>
