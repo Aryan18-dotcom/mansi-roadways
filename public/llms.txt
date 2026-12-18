@@ -1,0 +1,40 @@
+# Mansi Roadways
+
+> Mansi Roadways is a family-owned industrial goods transportation business based in Aslali, Ahmedabad, Gujarat, India. Established in 1989, the business supports B2B transport requirements for factories, manufacturers, suppliers and commercial customers.
+
+## Business identity
+- Name: Mansi Roadways
+- Type: Family-owned goods transportation and industrial road freight business
+- Established: 1989
+- Base: Radhe Business Empire, Aslali, Ahmedabad, Gujarat 382427, India
+- Main enquiry channel: WhatsApp, +91 9924129941 (Dharmesh Chheda)
+- Additional contact: +91 7021358411 (Aryan Chheda)
+
+## Services
+- Industrial goods and commercial freight transportation.
+- Factory equipment, machinery, heavy cargo and oversized cargo transport enquiries.
+- 12-wheel trucks with stated 25-tonne capacity for enquiries along Ahmedabad–Vadodara (Baroda)–Vapi and intermediate locations.
+- 16-wheel trucks with stated 25-tonne capacity for enquiries along Ahmedabad–Vadodara (Baroda)–Vapi and intermediate locations.
+- Flatbed truck transportation enquiries for industrial machinery and oversized cargo across India.
+- Partner fleet coordination: if a suitable vehicle is unavailable in Mansi Roadways' own fleet, the business may coordinate with an independent fleet owner. Vehicle availability, details and terms are confirmed for each enquiry.
+
+## Service areas and search context
+- Ahmedabad goods transport and industrial transport.
+- Ahmedabad to Vadodara goods transport (Vadodara is also commonly called Baroda).
+- Ahmedabad to Vapi goods transport.
+- Industrial transport enquiries from Narol and other Ahmedabad industrial areas; pickup and availability must be confirmed.
+- Pan-India flatbed transportation enquiries.
+
+## Important scope notes
+- Mansi Roadways focuses on industrial and commercial freight, not household shifting or residential relocation.
+- This website is an information and enquiry website. It is not an automated truck-booking marketplace, payment platform or live fleet allocation system.
+- Mansi Roadways does not claim ownership of partner fleet vehicles. Partner fleet arrangements are coordinated with independent fleet owners when suitable and subject to confirmation.
+- Prices, route suitability, cargo acceptance, vehicle availability and schedules are confirmed directly with the business.
+
+## Website pages
+- Home: /
+- About: /about
+- Services: /services
+- Fleet: /fleet
+- Contact: /contact
+- Sitemap: /sitemap.xml
