@@ -49,6 +49,9 @@ export const metadata: Metadata = {
     "truck booking enquiry",
   ],
   applicationName: siteConfig.name,
+  verification: {
+    google: "-DBKZ8rR4sxMLDMjjx3d4CiAK0-b-3X32lQrybDX-j0",
+  },
   icons: {
     icon: [
       { url: "/logo/favicon.png", type: "image/png", sizes: "512x512" },
