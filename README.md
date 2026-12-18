@@ -50,7 +50,7 @@ Do not launch with the example domain. The domain is used for canonical metadata
 
 ## Confirmed operating model
 - 12-wheel and 16-wheel trucks, stated 25-tonne capacity: enquiries for Ahmedabad–Vadodara (Baroda), Ahmedabad–Vapi and intermediate locations.
-- Flatbed trucks: pan-India enquiries for suitable industrial cargo.
+- ODC trucks: pan-India enquiries for suitable industrial cargo.
 - Partner fleet coordination: if a suitable vehicle is unavailable in Mansi Roadways' own fleet, the business may coordinate with an independent fleet owner. Vehicle availability and commercial terms are confirmed directly.
 - Industrial and commercial freight only; no household shifting.
 - Fleet quantities are deliberately not published.
