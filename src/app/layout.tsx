@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   verification: {
     google: "-DBKZ8rR4sxMLDMjjx3d4CiAK0-b-3X32lQrybDX-j0",
   },
-  icons:{icon:"/icon.png",shortcut:"/icon.png"}
+  icons:{icon:"/icon.png",shortcut:"/icon.png"},
   openGraph: {
     type: "website",
     locale: "en_IN",
