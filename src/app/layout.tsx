@@ -52,7 +52,14 @@ export const metadata: Metadata = {
   verification: {
     google: "-DBKZ8rR4sxMLDMjjx3d4CiAK0-b-3X32lQrybDX-j0",
   },
-  icons:{icon:"/icon.png",shortcut:"/icon.png"},
+  icons: {
+    icon: [
+      { url: "/icon.png", sizes: "256x256", type: "image/png" },
+    ],
+    shortcut: "/icon.png",
+    apple: "/icon.png",
+  },
+
   openGraph: {
     type: "website",
     locale: "en_IN",
@@ -105,7 +112,7 @@ export default function RootLayout({
     "@id": `${siteConfig.url}/#business`,
     name: siteConfig.name,
     url: siteConfig.url,
-    logo: `${siteConfig.url}/logo/favicon.png`,
+    logo: `${siteConfig.url}/icon.png`,
     image: `${siteConfig.url}/banner.jpg`,
     foundingDate: "1989",
     description: siteConfig.description,
