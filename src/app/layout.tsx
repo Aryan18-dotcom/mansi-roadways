@@ -55,15 +55,15 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: "/icon.png",
+        url: "/icon.svg",
         sizes: "192x192",
         type: "image/png",
       },
     ],
-    shortcut: "/icon.png",
+    shortcut: "/icon.svg",
     apple: [
       {
-        url: "/icon.png",
+        url: "/icon.svg",
         sizes: "192x192",
         type: "image/png",
       },
@@ -122,7 +122,7 @@ export default function RootLayout({
     "@id": `${siteConfig.url}/#business`,
     name: siteConfig.name,
     url: siteConfig.url,
-    logo: `${siteConfig.url}/icon.png`,
+    logo: `${siteConfig.url}/icon.svg`,
     image: `${siteConfig.url}/banner.jpg`,
     foundingDate: "1989",
     description: siteConfig.description,
