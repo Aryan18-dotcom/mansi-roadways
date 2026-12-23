@@ -52,27 +52,27 @@ export const metadata: Metadata = {
   verification: {
     google: "-DBKZ8rR4sxMLDMjjx3d4CiAK0-b-3X32lQrybDX-j0",
   },
-  icons: {
-    icon: [
-      {
-        url: "/icon.svg",
-        type: "image/svg+xml",
-      },
-      {
-        url: "/icon.png",
-        type: "image/png",
-        sizes: "192x192",
-      },
-    ],
-    shortcut: "/icon.svg",
-    apple: [
-      {
-        url: "/icon.png",
-        type: "image/png",
-        sizes: "192x192",
-      },
-    ],
-  },
+  // icons: {
+  //   icon: [
+  //     {
+  //       url: "/icon.svg",
+  //       type: "image/svg+xml",
+  //     },
+  //     {
+  //       url: "/icon.png",
+  //       type: "image/png",
+  //       sizes: "192x192",
+  //     },
+  //   ],
+  //   shortcut: "/icon.svg",
+  //   apple: [
+  //     {
+  //       url: "/icon.png",
+  //       type: "image/png",
+  //       sizes: "192x192",
+  //     },
+  //   ],
+  // },
 
   openGraph: {
     type: "website",
