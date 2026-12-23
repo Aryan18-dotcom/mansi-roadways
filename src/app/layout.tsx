@@ -56,16 +56,20 @@ export const metadata: Metadata = {
     icon: [
       {
         url: "/icon.svg",
-        sizes: "192x192",
+        type: "image/svg+xml",
+      },
+      {
+        url: "/icon.png",
         type: "image/png",
+        sizes: "192x192",
       },
     ],
     shortcut: "/icon.svg",
     apple: [
       {
-        url: "/icon.svg",
-        sizes: "192x192",
+        url: "/icon.png",
         type: "image/png",
+        sizes: "192x192",
       },
     ],
   },
